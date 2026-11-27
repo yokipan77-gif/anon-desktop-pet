@@ -1,19 +1,10 @@
-<p align="center">
-  <img src="docs/banner.svg" alt="Anon Desktop Pet Banner" width="100%" />
-</p>
+# 爱音桌宠 3.0 · Anon Desktop Pet
 
-<p align="center">
-  <a href="https://github.com/yokipan77-gif/anon-desktop-pet/releases"><code>v3.0.0 Releases</code></a> · <code>Windows 10/11 x64</code> · <code>DeepSeek / Ollama</code> · <a href="LICENSE">MIT License</a>
-</p>
+[`v3.0.0 Releases`](https://github.com/yokipan77-gif/anon-desktop-pet/releases) · `Windows 10/11 x64` · `DeepSeek / Ollama` · [MIT License](LICENSE)
 
-<p align="center">
-  <strong>今天，也一起吧。</strong> 独立运行的千早爱音 Q 版 Windows 桌宠。<br />
-  粉色长发、薄荷色吉他，以及一个会眨眼、散步、害羞的小小陪伴——离线可用，3.0 可选接入 DeepSeek 或本机 Ollama 聊天并保存长期记忆。
-</p>
+**今天，也一起吧。** 独立运行的千早爱音 Q 版 Windows 桌宠。粉色长发、薄荷色吉他，以及一个会眨眼、散步、害羞的小小陪伴——离线可用，3.0 可选接入 DeepSeek 或本机 Ollama 聊天并保存长期记忆。
 
-<p align="center">
-  <img src="docs/room.png" alt="爱音的小房间" width="840" />
-</p>
+![爱音的小房间](docs/room.png)
 
 ## 下载即用
 
