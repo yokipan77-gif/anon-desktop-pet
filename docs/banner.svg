@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Anon Desktop Pet Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171118"/>
+      <stop offset="52%" stop-color="#1f1620"/>
+      <stop offset="100%" stop-color="#141d1c"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="16%" cy="24%" r="50%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMint" cx="86%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#fce7f3" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glowPink)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glowMint)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.5" fill="none" stroke="#423040" stroke-width="1.5"/>
+
+  <rect x="64" y="42" width="68" height="3.5" rx="2" fill="#f472b6"/>
+
+  <g transform="translate(940, 32)">
+    <rect width="196" height="28" rx="14" fill="#261b26" stroke="#f472b6" stroke-opacity="0.5"/>
+    <circle cx="16" cy="14" r="4" fill="#34d399"/>
+    <text x="29" y="18.5" fill="#fdf2f8" font-family="'Segoe UI', 'Microsoft YaHei UI', sans-serif" font-size="12" font-weight="600">v3.0.0 · Windows 10/11</text>
+  </g>
+
+  <text x="64" y="126" fill="#fdf2f8" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="54" font-weight="800" letter-spacing="1"><tspan fill="#f472b6">♪ </tspan>Anon Desktop <tspan fill="#34d399">Pet</tspan></text>
+
+  <text x="68" y="172" fill="#fce7f3" font-family="'PingFang SC', 'Microsoft YaHei UI', 'Segoe UI', sans-serif" font-size="21" font-weight="600" letter-spacing="0.5">爱音桌宠 3.0 · 千早爱音 Q 版独立 Windows 桌宠 —— 今天，也一起吧。</text>
+
+  <text x="68" y="205" fill="#c4b5c4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5">Offline Chihaya Anon Companion · 2D Mesh Animation · Optional DeepSeek &amp; Local Ollama Chat with Memory</text>
+
+  <g transform="translate(64, 234)" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="154" height="30" rx="8" fill="#261b26" stroke="#f472b6" stroke-opacity="0.5"/>
+    <text x="77" y="19.5" text-anchor="middle" fill="#fbcfe8">24 Poses · 2D Mesh</text>
+
+    <rect x="168" y="0" width="170" height="30" rx="8" fill="#261b26" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="253" y="19.5" text-anchor="middle" fill="#6ee7b7">DeepSeek / Ollama</text>
+
+    <rect x="352" y="0" width="156" height="30" rx="8" fill="#261b26" stroke="#524152"/>
+    <text x="430" y="19.5" text-anchor="middle" fill="#f5d0fe">Local Memory</text>
+
+    <rect x="522" y="0" width="166" height="30" rx="8" fill="#261b26" stroke="#524152"/>
+    <text x="605" y="19.5" text-anchor="middle" fill="#e2e8f0">Portable / Setup</text>
+  </g>
+</svg>
